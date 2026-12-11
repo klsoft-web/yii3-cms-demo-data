@@ -1,0 +1,34 @@
+{
+    "name": "klsoft/yii3-cms-demo-data",
+    "type": "library",
+    "description": "This package provides demo data for the Yii3 CMS",
+    "homepage": "https://github.com/klsoft-web/yii3-cms-demo-data",
+    "keywords": [
+        "yii3",
+        "yii3-cms",
+        "yii3-cms-entities"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "klsoft/yii3-cms-entities": "^1.0",
+        "yiisoft/cache": "^3.2",
+        "yiisoft/yii-console": "^2.4.2"
+    },
+    "extra": {
+        "config-plugin-options": {
+            "source-directory": "config"
+        },
+        "config-plugin": {
+            "params-console": "params-console.php"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Klsoft\\Yii3CmsDemoData\\": "src"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
